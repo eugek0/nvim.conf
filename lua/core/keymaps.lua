@@ -64,6 +64,7 @@ map("v", "<", "<gv")
 
 -- Telescope
 map("n", "<leader>ff", "<cmd>Telescope find_files<cr>", { desc = "Find files" })
+map("n", "<leader>fg", "<cmd>Telescope git_status<cr>", { desc = "Find changed Git files" })
 map("n", "<leader>fw", "<cmd>Telescope live_grep<cr>", { desc = "Find with regex" })
 map("n", "<leader>fo", "<cmd>Telescope oldfiles<cr>", { desc = "Find old files" })
 
