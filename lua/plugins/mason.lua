@@ -32,7 +32,6 @@ return {
 				"clangd",
 				"clang-format",
 				"bash-language-server",
-				"omnisharp",
 				"basedpyright",
 				"json-lsp",
 				"tailwindcss-language-server",
