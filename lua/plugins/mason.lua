@@ -16,6 +16,7 @@ return {
 		opts = {
 			ensure_installed = {
 				"lua-language-server",
+				"svelte-language-server",
 				"stylua",
 				"html-lsp",
 				"css-lsp",
